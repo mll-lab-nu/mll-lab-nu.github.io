@@ -33,7 +33,6 @@ What is the MLL Lab? The MLL Lab is Manling Li's research group at Northwestern 
 - Projects: https://www.mll.lab.northwestern.edu/projects/
 - Publications: https://www.mll.lab.northwestern.edu/publications/
 - Team: https://www.mll.lab.northwestern.edu/team/
-- Join us: https://www.mll.lab.northwestern.edu/joinus/
 - Blog: https://www.mll.lab.northwestern.edu/blog/
 - PI homepage (Manling Li): https://limanling.github.io/
 - GitHub organization: https://github.com/mll-lab-nu
@@ -61,4 +60,3 @@ What is the MLL Lab? The MLL Lab is Manling Li's research group at Northwestern 
 ## Contact
 
 - Email: manling.li@northwestern.edu
-- PhD applicants: apply to Northwestern CS and select Manling Li as a potential advisor (details at https://www.mll.lab.northwestern.edu/joinus/).
