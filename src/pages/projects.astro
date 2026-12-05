@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
+import recentProjects from '../data/recent_projects.json';
 import Container from '../components/ui/Container.astro';
 import SectionHeader from '../components/ui/SectionHeader.astro';
 ---
@@ -14,65 +15,7 @@ import SectionHeader from '../components/ui/SectionHeader.astro';
 			<h1 class="text-4xl md:text-6xl font-heading font-bold text-secondary-900 text-center mb-12">Our Projects</h1>
 
 			<div class="space-y-12">
-				<Card
-					image_src="/assets/images/efe-landing.webp"
-					title="Embodied First Exam"
-					website_link="https://www.embodied-first-exam.ai"
-					github_link="https://github.com/mll-lab-nu/embodied-first-exam"
-					body="Embodied First Exam is the first exam for code agents in the physical world. In every task, a coding agent writes a program, runs it on a robot in a frozen scene, and sees what happens. Tasks come from many benchmark suites, including nine suites written for this exam, from robot painting and dexterous hand manipulation to robot sports matches and embodied safety."
-				/>
-
-				<Card
-					image_src="https://viewagent.github.io/figures/environment_overview.png"
-					title="ViewAgent"
-					website_link="https://viewagent.github.io/"
-					body="ViewAgent studies whether VLM agents can plan camera moves to find a target view in real 3D scenes. Its ViewSuite benchmark exposes a multi-turn view-planning gap and shows how on-policy view graph distillation improves spatial planning."
-				/>
-
-				<Card
-					image_src="/assets/images/ragen2.png"
-					title="RAGEN-2"
-					website_link="https://ragen-ai.github.io/v2/"
-					paper_link="https://arxiv.org/abs/2604.06268"
-					github_link="https://github.com/mll-lab-nu/RAGEN"
-					body="RAGEN-2 studies reasoning collapse in agentic RL — how multi-turn LLM agents drift into template and low-entropy failure modes — and how to keep reasoning diverse and input-grounded. Oral (Top 0.7%) at ICML 2026 and Best Paper (Top 1%) at the CVPR 2026 MMRAgI Workshop."
-				/>
-
-				<Card
-					image_src="https://ragen-ai.github.io/bagen/og-card.jpg"
-					title="BAGEN"
-					website_link="https://ragen-ai.github.io/bagen/"
-					paper_link="https://arxiv.org/abs/2606.00198"
-					github_link="https://github.com/mll-lab-nu/BAGEN"
-					body="BAGEN (Budget-Aware Agent) studies whether LLM agents know what they will spend: while working on a task, a budget-aware agent predicts bounds on its remaining tokens, time, and money and stops early when the task is unlikely to finish within budget. Frontier agents turn out to be over-optimistic, and budget-aware early stopping saves 28-64% of tokens at a 1.6-4.2% success cost. Presented at the ICML 2026 RLxF and Agents in the Wild workshops."
-				/>
-
-				<Card
-					image_src="/assets/images/mindcube-card.jpg"
-					title="MindCube"
-					website_link="https://mind-cube.github.io/"
-					paper_link="https://arxiv.org/abs/2506.21458"
-					github_link="https://github.com/mll-lab-nu/MindCube"
-					body="MindCube probes whether VLMs can build a spatial mental model from limited views — tracking object position and orientation and mentally simulating unseen viewpoints. ICLR 2026; Best Paper at the ICCV 2025 SP4V Workshop and selected as The Best of ICCV."
-				/>
-
-				<Card
-					image_src="/assets/images/enact.jpg"
-					title="ENACT"
-					website_link="https://enact-embodied-cognition.github.io/"
-					paper_link="https://enact-embodied-cognition.github.io/enact.pdf"
-					github_link="https://github.com/mll-lab-nu/ENACT"
-					body="ENACT benchmarks the embodied cognition of VLMs by having them world-model egocentric interaction — predicting the forward and inverse dynamics of first-person manipulation. ICLR 2026, with two Outstanding Paper Awards at ICLR 2026 workshops."
-				/>
-
-				<Card
-					image_src="/assets/images/theory-of-space.png"
-					title="Theory of Space"
-					website_link="https://theory-of-space.github.io/"
-					paper_link="https://arxiv.org/abs/2602.07055"
-					github_link="https://github.com/mll-lab-nu/Theory-of-Space"
-					body="Theory of Space asks whether foundation models can construct, revise, and exploit a spatial belief through active exploration — integrating partial observations into a globally consistent map. ICLR 2026."
-				/>
+				{recentProjects.map(project => <Card {...project} />)}
 
 				<Card
 					image_src="/assets/images/ragen.png"
